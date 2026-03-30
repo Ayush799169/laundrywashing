@@ -1,0 +1,478 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: "Poppins", sans-serif;
+  background: #f5f5f5;
+}
+
+/* Header Styles */
+
+header {
+  background: #fff;
+  padding: 20px;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.logo-info {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  margin-left: 30px;
+}
+nav ul {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  font-size: 22px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  cursor: pointer;
+  color: #333;
+  transition: color 0.3s ease;
+  border-bottom: 2px solid transparent;
+}
+nav ul li a:hover {
+  border-bottom: 2px solid #68f09c;
+}
+
+.username {
+  display: flex;
+  font-size: 30px;
+  background-color: rgb(197, 251, 251);
+  color: rgb(9, 104, 104);
+  padding: 10px 15px;
+  border-radius: 5px;
+  margin-right: 50px;
+}
+
+/* Hero Section Styles */
+
+.hero-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 50px;
+}
+.hero-left {
+  max-width: 500px;
+}
+.hero-left h1 {
+  font-size: 48px;
+  color: #333;
+  margin-bottom: 20px;
+}
+.hero-left h2 {
+  font-size: 24px;
+  color: rgb(62, 173, 188);
+  margin-bottom: 20px;
+  font-size: 40px;
+}
+.hero-left p {
+  font-size: 18px;
+  color: #666;
+  margin-bottom: 30px;
+  font-size: 20px;
+}
+.hero-left button {
+  padding: 15px 30px;
+  font-size: 18px;
+  color: #fff;
+  background-color: rgb(14, 137, 186);
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.hero-right img {
+  width: 400px;
+  height: auto;
+  margin-right: 80px;
+}
+
+/* Achievement Section Styles */
+
+.achievement {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 35px;
+  background-color: rgb(85, 184, 223);
+}
+.achievement h3 {
+  font-size: 30px;
+  color: black;
+  margin-left: 50px;
+}
+.achievement-content {
+  display: flex;
+  gap: 60px;
+  margin-right: 50px;
+}
+.achievement-content div {
+  flex-direction: column;
+  align-items: center;
+}
+.achievement-content div h4 {
+  font-size: 24px;
+  color: black;
+}
+.achievement-content div p {
+  font-size: 18px;
+  color: #333;
+}
+
+/* Services Section Styles */
+
+.services-section {
+  display: flex;
+  gap: 20px;
+  padding: 40px;
+  background-color: #f5f5f5;
+  
+}
+
+.services-left {
+  background-color: #fff;
+  width: 60%;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  
+  
+}
+.services-left h2{
+    font-size: 30px;
+    color: #333;
+    margin-bottom: 20px;
+}
+.services-left p{
+    font-size: 18px;
+    color: #333;
+    margin-bottom: 20px;
+    
+}
+
+
+.service-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  margin-bottom:20px;
+}
+.service-item h4{
+    font-size: 20px;
+    color: #333;
+    margin-top:15px;
+    
+}
+.service-item p{
+    font-size:22px;
+    color: #b01cc7;
+    margin-top:40px;
+    
+}
+.add-btn {
+  padding: 10px 15px;
+  font-size: 16px;
+  color: #fff;
+  background-color: rgb(14, 137, 186);
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  margin-left: 10px;
+  margin-top: 20px;
+}
+
+.services-right {
+  width:40%;
+  background-color: white;
+  padding: 20px;
+  border-radius: 10px;
+
+}
+.services-right h2{
+    font-size: 30px;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+
+#cartitem{
+  background: #fff;
+  padding: 20px;
+  border-radius: 15px;
+  text-align: center;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+#cartitem .cart-header {
+  display: flex;
+  justify-content: space-between;
+  font-weight: bold;
+  border-bottom: 2px solid #eee;
+  padding-bottom: 10px;
+  margin-bottom: 10px;
+}
+#cartitem .cart-header span {
+    width: 35%;
+  text-align: center;
+}
+#cartitem h2{
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+
+#cartitem h4{
+  font-size: 25px;
+  color: #333;
+}
+
+#cartitem p{
+  font-size: 20px;
+  color: #343232;
+}
+
+.cart-row{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 0;
+  border-bottom: 1px solid #eee;
+}
+.cart-row span {
+    width: 35%;
+  text-align: center;
+}
+
+
+
+#cart-summary{
+display: flex;
+justify-content: space-between;
+  font-weight: bold;
+  border-top: 2px solid #dddd;
+  padding-top: 10px;
+  align-items: center;
+  margin-top: 15px;
+}
+#cart-summary span{
+    font-size: 22px;
+    color: #333;
+}
+#cart-summary p{
+    font-size: 22px;
+    color: #1a091d;
+}
+.remove-btn {
+  padding: 5px 10px;
+  font-size: 14px;
+  color:red;
+  background-color: #ffe5ef;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.booking-form{
+  margin-top: 20px;
+  margin-top: 10px;
+}
+.booking-form h3{
+    font-size: 30px;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+#bookingform{
+    display: flex;
+    flex-direction: column;
+    gap:10px;
+    margin-top: 20px;
+}
+
+#bookingform label{
+    font-size: 18px;
+    color: #333;
+}
+#bookingform input{
+    padding: 10px;
+    font-size: 16px;
+    border: 2px solid #ccc;
+    border-radius: 5px;
+}
+#bookingform button{
+    padding: 10px 20px;
+    font-size: 16px;
+    color: #fff;
+    background-color: rgb(14, 137, 186);
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+#formmessage{
+    font-size: 18px;
+    color: green;
+    margin-top: 10px;
+    font-weight: bold;;
+}
+
+
+/* Features Section Styles */
+
+.features {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 50px;
+}
+.feature-box {
+  width: 200px;
+  text-align: center;
+}
+.feature-box img {
+  width: 100px;
+  height: auto;
+  margin-bottom: 20px; /*added*/
+}
+
+/* Newsletter Section Styles */
+
+.newsletter {
+  background-color: rgb(85, 184, 223);
+  padding: 30px;
+}
+.newsletter-content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+}
+.newsletter-content h1 {
+  font-size: 30px;
+  color: white;
+}
+.newsletter-content form {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 10px;
+}
+.newsletter-content form input {
+  padding: 10px;
+  font-size: 16px;
+  border: none;
+  border-radius: 5px;
+}
+.newsletter-content form button {
+  padding: 10px 20px;
+  font-size: 16px;
+  color: #fff;
+  background-color: rgb(14, 137, 186);
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* Footer Styles */
+
+footer {
+  background-color: #1f2533;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  text-align: center;
+  padding: 20px;
+}
+footer h3 {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+footer h2 {
+  font-size: 25px;
+  margin-bottom: 10px;
+}
+footer p {
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+.footer-social i {
+  font-size: 20px;
+  color: white;
+  margin: 8px;
+  cursor: pointer;
+}
+
+/*media query for responsive design*/
+@media (max-width: 768px) {
+    .nav{
+        flex-direction: column;
+        gap: 20px;
+        align-items: center;
+    }
+    .nav ul {
+      display: flex;
+        gap: 20px;
+        flex-wrap: wrap;
+    }
+    .nav ul li a {
+        font-size: 18px;
+    }
+    
+  .hero-section {
+    flex-direction: column;
+    text-align: center;
+  }
+  .hero-right img {
+    width: 100%;
+    height: auto;
+    margin-right: 0;
+  }
+  .achievement {
+    flex-direction: column;
+    text-align: center;
+  }
+  .achievement-content {
+    flex-direction: column;
+    gap: 20px;
+  }
+  .services-section {
+    flex-direction: column;
+  }
+  .services-left, .services-right {
+    width: 100%;
+    margin-bottom: 20px;
+  }
+.features {
+  flex-direction: column;
+  text-align: center;
+}
+.newsletter-content {
+  flex-direction: column;
+  text-align: center;
+}
+.newsletter-content form {
+  grid-template-columns: 1fr;
+}
+.footer{
+  flex-direction: column;
+  text-align: center;
+}
+.footer-social {
+  margin-top: 20px;
+}
+}
